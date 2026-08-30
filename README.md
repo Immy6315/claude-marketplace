@@ -8,6 +8,7 @@ A Claude Code plugin marketplace by [@Immy6315](https://github.com/Immy6315).
 |---|---|
 | `gr-reviewer` | Multi-agent PR reviewer that runs 7 specialist AI agents in parallel and posts inline GitHub comments. |
 | `eng-org` | 5-role multi-agent engineering org (EM → Tech Leads → Domain Devs → Test agents → Reviewers). Drops a complete governance + review pipeline into any project via `/eng-org:init`. |
+| `seo-org` | Always-on SEO · AEO · GEO agency. Configure a website once via `/seo:configure`, then 12 specialist agents audit, fix, track and email daily/weekly/monthly reports across Google search, AI Overviews and generative engines. Ships an always-on engine that schedules itself on your machine — no cloud account required. |
 
 ## Add this marketplace to Claude Code
 
@@ -17,6 +18,7 @@ In Claude Code:
 /plugin marketplace add Immy6315/claude-marketplace
 /plugin install gr-reviewer@immy6315-marketplace
 /plugin install eng-org@immy6315-marketplace
+/plugin install seo-org@immy6315-marketplace
 ```
 
 That's it — Claude Code fetches and installs each plugin automatically. No extra
