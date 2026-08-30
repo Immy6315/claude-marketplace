@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Claude Code plugin marketplace by Immy6315 — multi-agent PR reviewer, 5-role engineering org, and always-on SEO/AEO/GEO agency plugins.",
-    "version": "0.13.0"
+    "version": "0.13.1"
   },
   "plugins": [
     {
@@ -84,7 +84,7 @@
         "package": "@eztech/seo-org"
       },
       "description": "Always-on SEO · AEO · GEO agency — configure once per website, then autonomous agents audit, fix, track, and email daily/weekly/monthly reports across Google search, AI answer engines (AI Overviews), and generative engines (ChatGPT/Perplexity/Gemini). 12 specialist agents distilled from a 1107-page practitioner manual: monitor, on-page, technical, internal-links, keyword-strategist, local-gbp, aeo-geo, backlinks, competitor-intel, reporting, compliance, orientation. Ships a dependency-light Node engine that applies the manual's numeric thresholds, so a headless 06:00 run produces a correct report with or without an LLM, and schedules itself with the host's native scheduler (launchd on macOS — sleep-aware; cron on Linux) with no cloud account required. 14 pluggable tool adapters on a provide-key-to-activate model: give a key and it activates, give both Ahrefs and SEMrush (or Perplexity and ChatGPT) and both run and cross-check, give neither and the capability degrades to a documented free fallback while the owner is emailed the exact key to add — a missing tool never crashes a run. An append-only history store plus trend engine opens every email with measurable progress since the last run and since baseline, so improvement is visible long before rankings move. The off-page loop (manual ch 73–80) is human-gated end to end: directory discovery with hard vetting, competitor referring-domain gap, digital-PR drafts, unlinked-mention reclaim, link-velocity and penalty guards, linkable-asset proposals, and link→ranking impact measured at +2/+4 weeks. Whatever the engine prepares but cannot finish itself (captcha, login, human send) arrives as a handoff email with the link, the pre-filled data, and the one remaining step. Optional permission-gated deployment ships on-page/technical fixes as pull requests (read-only / pr / ask-every-time / pre-authorized scopes), reminds until merged, then verifies the change went live — it never holds production keys. Guardrails are non-negotiable: propose-only in the loop, ambiguous signals go to human review, and nothing outward-facing (indexing, live pages, content, outreach, GBP, disavow) is ever published without explicit approval. Also ships a generated Kiro CLI variant from the same source, so both runtimes stay in lock-step.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "seo-marketing",
       "tags": [
         "seo",
